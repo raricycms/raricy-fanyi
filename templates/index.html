@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+	<title>本地翻译 | Raricy Fanyi</title>
+	<link rel="stylesheet" href="/static/css/styles.css">
+</head>
+<body>
+	<header class="app-header">
+		<h1>Raricy 翻译</h1>
+	</header>
+	<main class="container">
+		<section class="controls">
+			<div class="select-row">
+				<label for="sourceSelect">来源语言</label>
+				<select id="sourceSelect">
+					<option value="auto">自动检测</option>
+				</select>
+				<button id="swapBtn" class="swap">⇄</button>
+				<label for="targetSelect">目标语言</label>
+				<select id="targetSelect"></select>
+			</div>
+		</section>
+		<section class="panes">
+			<div class="pane">
+				<textarea id="inputText" placeholder="在这里输入要翻译的内容..." rows="6"></textarea>
+			</div>
+			<div class="pane">
+				<textarea id="outputText" placeholder="翻译结果会显示在这里" rows="6" readonly></textarea>
+			</div>
+		</section>
+		<section class="actions">
+			<button id="translateBtn" class="primary">翻译</button>
+		</section>
+	</main>
+	<footer class="app-footer">
+		<span>仅本机服务，无任何外部链接</span>
+	</footer>
+	<script src="/static/js/app.js"></script>
+</body>
+</html>
